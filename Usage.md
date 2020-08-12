@@ -15,8 +15,8 @@ class Program : Thor {
 In the static `Main` method, call `Start<Program>(args)` to parse the arguments and start the program.
 
 ```csharp
-static int Main(string[] args) {
-    return Start<Program>(args);
+static Task<int> Main(string[] args) {
+    return StartAsync<Program>(args);
 }
 ```
 
